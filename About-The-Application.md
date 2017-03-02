@@ -56,14 +56,22 @@ This application creates an Inverted Index from each text property of the JSON f
 
      > https://github.com/Andela-ddiei/inverted-index.git
 - Navigate  to the repo's folder on your computer.
-``` cd inverted-index/ ```
+
+     > cd inverted-index/
+
 - Ensure you have [Node.js](https://nodejs.org/en/) installed.
-- Install the app's dependencies using npm. 
-   ``` npm install```
+- Install the app's dependencies using npm.
+ 
+     > npm install
+
 - Run tests in your terminal.
-   ``` npm test```
+
+     > npm test
+
 - Start the application.
-   ``` npm start```
+
+     > npm start
+
 This launches the app on your default browser on http://localhost:3030
 
 
