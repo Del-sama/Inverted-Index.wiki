@@ -2,4 +2,4 @@ Welcome to **Inverted Index Application** an elastic search application implemen
 
 - [Home](Home)
 - [Introduction](Introduction)
-- [About The Application](About The Application)
+- [About The Application](About-The-Application)
